@@ -1,3 +1,3 @@
 **Introduction**
 
-**Interfacing with the Database**
+**Interfacing Between Java Classes and the Database**

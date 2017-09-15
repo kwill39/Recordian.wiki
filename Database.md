@@ -1,3 +1,3 @@
 **Introduction**
 
-**Interfacing Between Java Classes and the Database**
+**Mapping Between Java Classes and SQLite Records**

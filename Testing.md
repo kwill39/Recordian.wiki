@@ -1,8 +1,8 @@
-![JUnit 5 Banner](http://junit.org/junit4/images/junit5-banner.png)
+![JUnit Logo](https://avatars3.githubusercontent.com/u/874086?v=4&s=400)
 
 ***
 
-JUnit was used for all of the test classes in this project. Currently, only the object relational mapping classes, which interface between model classes and database records, have test classes. I do realize, however, that it's incredibly important for all methods throughout a program to have tests written for them.
+JUnit was used to test classes in this project. Currently, only the object relational mapping classes, which interface between model classes and database records, have test classes. I do realize, however, that it's incredibly important for all methods throughout a program to have tests written for them.
 
 I completed a course on JUnit through Lynda.com at the beginning of this project, but it didn't cover how to test methods dealing with JavaFX GUI features. At the time, I didn't believe it was necessary to concern myself with writing tests for the FXML controllers because I didn't believe this program would grow to be as large as it is today.
 

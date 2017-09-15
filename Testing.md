@@ -1,4 +1,4 @@
-![JUnit Logo](https://avatars3.githubusercontent.com/u/874086?v=4&s=400)
+![JUnit Logo](http://www.swtestacademy.com/wp-content/uploads/2015/11/Junit_Logo.png)
 
 ***
 

@@ -3,7 +3,7 @@
 
 **Introduction**
 
-Recordian uses an SQLite database. My first intuition was to solely use a simple flat file database, such as a text file, for the entire application. I later realized that I wanted a database with a little more flexibility when I took into consideration the fact that Recordian will keep track of the locations where a user works, the companies which they work for, and the supervisors whom they work under. The database would need to be able to: store various locations/companies/supervisors, retrieve any one of them on command, create new ones, update existing ones, and delete old ones. I knew I needed the database to be serverless while still carrying the benefits that a relational database has. So, upon further research, I settled on using an SQLite database.
+Recordian uses an SQLite database. My first intuition was to solely use a simple flat file database, such as a text file, for the entire application. I later realized that I wanted a database with a little more flexibility when I took into consideration the fact that Recordian will keep track of the locations where a user works, the companies which they work for, and the supervisors whom they work under. The database needed to be able to: store various locations/companies/supervisors, retrieve any one of them on command, create new ones, update existing ones, and delete old ones. I knew I needed the database to be serverless while still carrying the benefits that a relational database has. So, upon further research, I settled on using an SQLite database.
 
 _Note: Up until Version 3, a flat file database was used for recording log entries. Since Version 3, log entries have been stored in the database along with locations, companies, and supervisors._
 

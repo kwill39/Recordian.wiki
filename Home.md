@@ -1,4 +1,4 @@
-<img src="https://github.com/kwilliams3/Recordian-Images/blob/master/recordianLogo.svg" alt="Recordian Logo" width="175" height="175" align="middle">
+<img src="https://github.com/kwilliams3/Recordian-Images/blob/master/recordianLogoSquare.svg" alt="Recordian Logo" width="175" height="175" align="middle">
 <h1>Welcome to the Recordian wiki!</h1>
 
 Recordian was originally created for my father to help him keep track of the hours he worked each day after he went home. I discovered my father's need for an app like this after he expressed problems he was having with written logbooks. He wouldn't always remember to write down his hours, and occasionally, he would misplace the logbook entirely. I noticed that he frequently logged onto his computer after going home from work, and it was then that I knew I could help him find a better solution. I decided to build a personalized electronic logbook for him that would launch each time he started his computer.

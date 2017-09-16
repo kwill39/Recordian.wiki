@@ -9,4 +9,4 @@ _Note: Up until Version 3, a flat file database was used for recording log entri
 <br><br><br>
 **Object Relational Mapping**
 
-[coming soon]
+Converting between Java classes and database records is a common problem that Java developers encounter when making use of a relational database in their applications. I chose to use object relational mapping in order to solve this problem. I considered using an existing ORM such as Hibernate, but very few ORMs support an SQLite database. The majority of ORMs that do support SQLite are dedicated to Android applications. Consequently, their API documentation is tailored toward Android developers without consideration for the framework of a Java application.

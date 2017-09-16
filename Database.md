@@ -8,3 +8,5 @@ Recordian uses an SQLite database. My first intuition was to solely use a simple
 _Note: Up until Version 3, a flat file database was used for recording log entries. Since Version 3, log entries have been stored in the database along with locations, companies, and supervisors._
 
 **Mapping Between Java Classes and SQLite Records**
+
+[coming soon]

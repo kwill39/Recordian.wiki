@@ -6,7 +6,8 @@
 
 # Version3
 ![Version 3 Image](https://github.com/kwilliams3/Recordian-Images/blob/master/version3/screenshots/newLog.png)
-![Version 3 Image](https://github.com/kwilliams3/Recordian-Images/blob/3c8fd8b48ec3fd04467713d4170d580570a8190e/version3/screenshots/editLogs.png)
+![Version 3 Image](https://github.com/kwilliams3/Recordian-Images/blob/master/version3/screenshots/editLogs.png)
+![Version 3 Image](https://github.com/kwilliams3/Recordian-Images/blob/master/version3/screenshots/logEntriesPDF.png)
 ![Version 3 Image](https://github.com/kwilliams3/Recordian-Images/blob/master/version3/screenshots/locationBar.png)
 ![Version 3 Image](https://github.com/kwilliams3/Recordian-Images/blob/master/version3/screenshots/companyBar.png)
 ![Version 3 Image](https://github.com/kwilliams3/Recordian-Images/blob/master/version3/screenshots/supervisorBar.png)

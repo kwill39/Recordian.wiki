@@ -1,3 +1,3 @@
 <img src="http://dlsc.com/wp-content/uploads/2014/11/copy-javafx_logo_color_small1.png" alt="JavaFX Logo"><img src="http://jfoenix.com/img/logo-JFX.png" alt="JFoenix Logo" width="253" height="40">
 ***
-Recordian uses of a combination of JavaFX and CSS as well as [JFoenix](http://www.jfoenix.com/) for material design. I used JavaFX as the base for the GUI development, and I replaced most of the standard JavaFX buttons with JFoenix buttons. The datepicker, used when creating new logs, came from the JFoenix library as well.
+Recordian uses of a combination of JavaFX and CSS as well as [JFoenix](http://www.jfoenix.com/) for material design. I used JavaFX as the base for the GUI development and replaced most of the standard JavaFX buttons as well as the datepicker with JFoenix controls.

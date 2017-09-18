@@ -1,4 +1,4 @@
-## Kevin Boyette
+### Kevin Boyette
 
 <img src="https://media.licdn.com/mpr/mpr/shrinknp_400_400/AAEAAQAAAAAAAAzdAAAAJGQzODI2MzkxLWEzNTEtNGEwZS04ZmVmLWRmODQyYjZmMGE1ZQ.jpg" alt="Kevin Boyette Picture" width="200" height="200">
 

@@ -4,4 +4,6 @@
 
 ### [Testing](https://github.com/kwilliams3/Recordian/wiki/Testing)
 
+### [Interface Design](https://github.com/kwilliams3/Recordian/wiki/Interface-Design)
+
 ### [History of Releases](https://github.com/kwilliams3/Recordian/wiki/History-of-Releases)

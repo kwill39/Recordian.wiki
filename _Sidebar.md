@@ -1,4 +1,4 @@
-**[Home](https://github.com/kwilliams3/Recordian/wiki)**
+### [Home](https://github.com/kwilliams3/Recordian/wiki)
 
 **[Database](https://github.com/kwilliams3/Recordian/wiki/Database)**
 

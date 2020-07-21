@@ -1,4 +1,4 @@
-<img src="https://media.licdn.com/mpr/mpr/shrinknp_400_400/AAEAAQAAAAAAAAzdAAAAJGQzODI2MzkxLWEzNTEtNGEwZS04ZmVmLWRmODQyYjZmMGE1ZQ.jpg" alt="Kevin Boyette Picture" width="200" height="200">
+<img src="https://github.com/kwilliams3/Recordian-Images/blob/master/credits/kevin-picture.jpg" alt="Kevin Boyette Picture" width="200" height="200">
 
 ### Kevin Boyette
 
